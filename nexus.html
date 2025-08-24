@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projet - Nexus</title>
+    <link rel="icon" type="image/png" href="./image/favicon.png">
+
+    <!---------------------------------------- Police d'écriture Google Fonts ---------------------------------------------->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/projet/style.css" />
+    <script src="./js/bootstrap.js"></script>
+    <script src="./js/mainjs.js" defer></script>
+</head>
+
+<body>
+    <div class="project-block">
+        <!-- Header -->
+        <header>
+            <a href="#" class="project" onclick="Accueil()">Retour au portfolio</a>
+            <h1>Nexus</h1>
+            <ul class="nav-item"> <button class="theme-toggle nav-link" onclick="toggleTheme()">🌞 / 🌙</button></ul>
+            <div class="project-img">
+                <img src="./image/projet/pentest.jpg" alt="IUT_web">
+            </div>
+        </header>
+        <p>Dans le cadre de mon cursus à l’IUT, j’ai conçu et développé une application mobile communicante inspirée du
+            concept de <b>Twitter (X).</b>Le projet s’est déroulé en plusieurs étapes : <b>rédaction d’un cahier des
+                charges</b>, <b>développement de l’application</b> et <b>rédaction d’une documentation technique</b>.
+            <br><br>
+        </p>
+        <!-- Objectif -->
+        <section class="objectif">
+
+            <h2>Objectif</h2>
+            <p>L’objectif était de concevoir une <b>application Android</b> avec <b>Android Studio (Java)</b>,
+                permettant aux utilisateurs de <b>publier des messages</b> et de <b>liker</b> ceux des autres. Un <b>fil
+                    d’actualité</b> dynamique affichait les publications selon leur <b>date</b> et leur
+                <b>popularité</b>, afin de mettre en avant les contenus les plus récents et pertinents. Une attention
+                particulière a été portée à <b>l’ergonomie</b> et à la <b>fluidité</b> pour offrir une expérience
+                utilisateur intuitive et agréable
+            </p>
+            </p>
+        </section>
+
+        <!-- Mission -->
+        <section class="mission">
+            <h2>Mission - Grandes étapes</h2>
+            <p>Pour mener à bien ce projet, j’ai d’abord conçu une <b>maquette</b> afin de visualiser l’interface et
+                organiser les fonctionnalités. J’ai ensuite déployé une <b>base de données Firebase</b> pour gérer les
+                <b>messages</b>, <b>likes</b> et <b>comptes utilisateurs</b>. Bien que non exigé initialement, j’ai
+                choisi d’intégrer un <b>système d’authentification</b> (inscription/connexion), permettant d’identifier
+                chaque utilisateur et de relier ses interactions à son compte. Enfin, j’ai développé le cœur de
+                l’application autour de trois fonctionnalités principales :
+            <ul>
+                <li><b>Publication</b> de messages ;</li>
+                <li><b>Système de like</b> pour interagir avec les contenus ;</li>
+                <li><b>Algorithme de tri</b> des messages selon la date et le nombre de likes.</li>
+            </ul>
+            </p>
+        </section>
+
+        <!-- Résultats -->
+        <section class="resultats-pentest">
+            <h2>Résultats</h2>
+            <p>J’ai livré une <b>application fonctionnelle</b> reposant sur une architecture moderne avec
+                <b>Firebase</b> comme backend. Ce projet m’a permis de développer mes compétences en <b>développement
+                    mobile</b>, <b>gestion de base de données</b> et <b>interface utilisateur</b>. Sur le plan humain,
+                il m’a également appris :
+            <ul>
+                <li><b>Patience</b>, pour surmonter les bugs et difficultés techniques ;</li>
+                <li><b>Organisation</b>, afin de concilier ce projet avec mes autres travaux d’IUT et d’entreprise ;
+                </li>
+                <li><b>Persévérance</b>, en allant au-delà des exigences initiales ;</li>
+                <li><b>Efficacité</b>, en livrant une solution complète et opérationnelle dans les délais impartis.</li>
+            </ul>
+            </p>
+            <br>
+            <br>
+            <a href="./fichier/rapport_nexus.pdf" class="rapport" target="_blank">Voir le rapport</a>
+        </section>
+    </div>
+    <!-- 🔹 PIED DE PAGE -->
+    <footer>
+        &copy; 2025 Clara Copeau. Tous droits réservés.
+    </footer>
+</body>
+
+</html>

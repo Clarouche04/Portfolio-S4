@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projet - Avaya</title>
+    <link rel="icon" type="image/png" href="./image/favicon.png">
+
+    <!---------------------------------------- Police d'écriture Google Fonts ---------------------------------------------->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/projet/style.css" />
+    <script src="./js/bootstrap.js"></script>
+    <script src="./js/mainjs.js" defer></script>
+</head>
+
+<body>
+    <div class="project-block">
+        <!-- Header -->
+        <header>
+            <a href="#" class="project" onclick="Accueil()">Retour au portfolio</a>
+            <h1>Migration de switchs Avaya obsolètent</h1>
+            <ul class="nav-item"> <button class="theme-toggle nav-link" onclick="toggleTheme()">🌞 / 🌙</button></ul>
+            <div class="project-img">
+                <img src="./image/projet/Avaya.png" alt="CAM-Avaya">
+            </div>
+        </header>
+        <p>Au cours de mon alternance de 2ème année j'ai pu mener un projet en autonomie au sein de la collectivité
+            Clermont Auvergne Métropole.
+            Ce projet consister à faire la migration d'équipements obsolètes de la marque Avaya.
+            <br><br>
+        </p>
+        <!-- Objectif -->
+        <section class="objectif">
+
+            <h2>Objectif</h2>
+
+
+            <p>L’absence de sauvegarde des switchs Avaya représente un risque majeur pour la continuité des services de
+                la métropole. La migration
+                vise à fiabiliser et uniformiser l’infrastructure réseau afin d’assurer une supervision efficace,
+                réduire les temps de réaction en
+                cas d’incident et garantir une disponibilité optimale. Elle s’inscrit dans un projet global
+                d’harmonisation des équipements sur
+                l’ensemble des sites de la métropole et de la ville de Clermont-Ferrand.</p>
+            <img src="./image/projet/avaya-pag/obj.png" alt="Schéma objectif">
+            <p>Les objectifs concrets sont :
+            <ul>
+                <li>Mettre en place des mises à jour et sauvegardes régulières à distance,</li>
+                <li>Garantir un accès sécurisé aux équipements,</li>
+                <li>Harmoniser le matériel réseau,</li>
+                <li>Permettre l’installation d’équipements PoE,</li>
+                <li>Améliorer la réactivité et la rapidité d’intervention en cas de panne</li>
+            </ul>
+            </p>
+        </section>
+
+        <!-- Mission -->
+        <section class="mission">
+            <h2>Mission - Grandes étapes</h2>
+            <p> Cette migration visait à renforcer la sécurité, la pérennité et l’harmonisation des infrastructures
+                informatiques,
+                tout en contribuant à la transition énergétique par une meilleure gestion des ressources.
+                <br>
+                Mes missions ont couvert plusieurs volets :
+            <ul>
+                <li>Préparation et analyse : inventaire détaillé des équipements existants, analyse d’impact et
+                    planification des interventions. </li>
+
+                <li>Configuration : réaménagement des ports, mise en place du routage inter-VLAN, des ACL, du relais
+                    DHCP, de la supervision via SNMP, ainsi que la sécurisation des accès avec Diffie-Hellman.</li>
+
+                <li>Mise en production : installation physique des nouveaux switchs, migration des services, tests de
+                    fonctionnement et suivi de la continuité réseau.</li>
+
+                <li>Support et maintenance : interventions ponctuelles sur site, mises à jour logicielles des switchs et
+                    participation à la gestion des tickets.</li>
+            </ul>
+            <br>
+
+            Ce projet m’a permis de développer à la fois mes compétences techniques en réseaux et cybersécurité, et mes
+            compétences organisationnelles en gestion de projet et en travail en équipe. </p>
+            <img src="./image/projet/avaya-pag/wbs.png" alt="wbs">
+        </section>
+
+        <!-- Résultats -->
+        <section class="resultats">
+            <h2>Résultats</h2>
+            <img src="./image/projet/avaya-pag/resultat.png" alt="Schéma résultat">
+            <p>La migration des switchs Avaya vers des équipements Aruba a été menée avec succès, dans le respect du
+                budget et des délais.
+                Le projet a permis de renforcer la sécurité du réseau (ACL, supervision SNMP, sécurisation des accès),
+                d’améliorer les performances
+                (routage inter-VLAN, redondance) et d’uniformiser les infrastructures de Clermont Auvergne Métropole.
+                Ces actions garantissent
+                la pérennité du parc réseau et facilitent la gestion future.</p>
+            <a href="./fichier/rapport_avaya .pdf" class="rapport" target="_blank">Voir le rapport</a>
+        </section>
+    </div>
+    <!-- 🔹 PIED DE PAGE -->
+    <footer>
+        &copy; 2025 Clara Copeau. Tous droits réservés.
+    </footer>
+</body>
+
+</html>

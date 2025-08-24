@@ -1,0 +1,678 @@
+/* 🔹 Variables globales : Définition des couleurs claires et foncées */
+:root {
+  /* Couleur de fond claire */
+  --bg-color: #f9f9f9;
+  /* Couleur de texte claire */
+  --text-color: #333;
+  /* Fond de l'entête */
+  --header-bg: #1e1e2f;
+  /* Texte dans l'entête */
+  --header-text: #fff;
+  /* Couleur accentuée pour les éléments interactifs */
+  --accent: #6c63ff;
+  /* Fond des cartes ou sections */
+  --card-bg: #fff;
+  /* Ajout spécial pour les blocs noirs */
+  /* texte blanc dans les blocs noirs */
+  --block-text-color: #ffffff;
+}
+
+/* 🔹 Mode sombre : redéfinit les variables pour un thème foncé */
+body.dark {
+  --bg-color: #1e1e2f;
+  --text-color: #f9f9f9;
+  --header-bg: #111;
+  --header-text: #fff;
+  --accent: #9a8cff;
+  --card-bg: #2b2b3d;
+  --block-text-color: #f9f9f9;
+  /* en sombre, toujours blanc aussi */
+}
+
+/* Logo de la page */
+.logo {
+  /* margin: 2vh; */
+  width: 12vh;
+  height: 12vh;
+}
+
+/* 🔹 Réinitialisation globale */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🔹 Scroll fluide */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 🔹 Corps de page : applique les variables et la transition pour thème clair/sombre */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* 🔹 ENTÊTE (HEADER) : barre de navigation fixée en haut */
+
+/* 🔹 Effet au survol des liens du menu */
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+}
+
+/* 🔹 Bouton pour changer de thème (clair/sombre) */
+.theme-toggle {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  background-color: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  padding: 5px 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+
+.theme-toggle:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+/* 🔹 SECTION GÉNÉRIQUE : mise en page de toutes les sections */
+section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 20px;
+}
+
+/* 🔹 Titres des sections */
+h2 {
+  color: var(--text-color);
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-left: 5px solid var(--accent);
+  padding-left: 10px;
+}
+
+/* 🔹 Paragraphe & listes dans les sections */
+p,
+ul {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
+p {
+  text-align: justify;
+  text-indent: 2em;
+}
+
+/* 🔹 PIED DE PAGE (FOOTER) */
+footer {
+  text-align: center;
+  padding: 30px;
+  background-color: var(--header-bg);
+  color: var(--header-text);
+  font-size: 14px;
+}
+
+/* 🔹 Liens généraux */
+a {
+  color: var(--accent);
+}
+
+/* 🔹 PRÉSENTATION : conteneur principal du bloc de présentation */
+.presentation-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  /* Empêche le passage en colonne en desktop */
+  padding: 40px 20px;
+  gap: 40px;
+  /* Espace entre texte et photo */
+}
+
+/* 🔹 Zone de texte de la présentation */
+.presentation-container .text {
+  flex: 1;
+  /* Le texte prend toute la largeur disponible */
+}
+
+/* 🔹 Titre (nom) dans la présentation */
+.presentation-container .text h1 {
+  font-size: 42px;
+  /* Texte plus grand pour le nom */
+  color: var(--text-color);
+  font-weight: bold;
+}
+
+/* 🔹 Paragraphe sous le nom */
+.presentation-container .text p {
+  font-size: 25px;
+  /* Texte plus gros pour la présentation */
+  margin-top: 10px;
+  color: var(--text-color);
+  text-indent: 0;
+  text-align: left;
+}
+
+/* 🔹 PHOTO de présentation en cercle avec effet */
+.photo-circle {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  /* Cercle parfait */
+  background: radial-gradient(circle, #e6e6e6 60%, transparent 60%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background-color: var(--bg-color);
+  box-shadow: 0 0 0 6px #cfcfcf, 0 8px 20px rgba(0, 0, 0, 0.1);
+  margin-left: 20px;
+  flex-shrink: 0;
+  /* Empêche l'image de se réduire */
+}
+
+/* 🔹 Image dans le cercle */
+.photo-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/*  FORMATION   */
+.formation-card {
+  background: var(--card-bg);
+  color: var(--text-color);
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid var(--accent);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  margin: 15px 0;
+  transition: background 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.formation-card:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.arrow {
+  font-size: 24px;
+}
+
+.slide-page {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  /* décalé hors écran */
+  width: 50%;
+  /* moitié de l'écran */
+  height: 100%;
+  background: var(--card-bg);
+  color: var(--text-color);
+  z-index: 2000;
+  padding: 40px 20px;
+  overflow-y: auto;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.2);
+  transition: right 0.4s ease-in-out;
+}
+
+/* PAGE OUVERTE */
+.slide-page.open {
+  right: 0;
+}
+
+/* BOUTON FERMER */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: var(--text-color);
+  cursor: pointer;
+  z-index: 2100;
+}
+
+/* EXPERIENCE PRO */
+/*text*/
+.exp p {
+  font-size: 18px;
+  text-indent: 0;
+}
+
+/*logo*/
+.CAM {
+  float: right;
+  margin-left: 2%;
+}
+
+.AAD {
+  float: left;
+  height: 140px;
+  width: 170px;
+  margin-right: 1%;
+}
+
+.Jury {
+  float: right;
+  height: 150px;
+  width: 150px;
+  margin-left: 2%;
+}
+
+.you {
+  float: left;
+  height: 150px;
+  margin-right: 1%;
+}
+
+/*COMPETENCES*/
+/* Boutons de sélection */
+.buttons {
+  margin-bottom: 20px;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  cursor: pointer;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.buttons button:hover {
+  background-color: #0056b3;
+}
+
+/* Conteneurs */
+.content {
+  display: none;
+}
+
+.active {
+  display: block;
+}
+
+/* Technique */
+.tech-blocks {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.tech-block {
+  cursor: pointer;
+  flex: 1;
+  /* prend toute la largeur disponible */
+  display: flex;
+  /* active flexbox */
+  flex-direction: column;
+  /* empile image + texte */
+  align-items: center;
+  /* centre horizontalement */
+  justify-content: flex-start;
+  /* aligne en haut du bloc */
+  padding: 10px;
+  border-radius: 8px;
+  background: rgb(8, 9, 9);
+  /* optionnel : pour mieux voir */
+  color: var(--block-text-color);
+  /* le texte prend la bonne couleur selon le mode */
+}
+
+.tech-block img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  margin-bottom: 10px;
+  /* espace entre l’image et le texte */
+}
+
+.tech-text {
+  margin-top: 10px;
+  font-style: italic;
+  text-align: justify;
+}
+
+/* Humaine */
+.human-blocks {
+  display: flex;
+  gap: 20px;
+}
+
+.human-block {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.human-block img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.Hoverlay {
+  position: absolute;
+  bottom: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: block;
+  text-align: center;
+  transition: bottom 0.3s;
+  font-weight: bold;
+  padding-top: 140px;
+}
+
+.human-block:hover .Hoverlay {
+  bottom: 0;
+}
+
+/* Langue */
+.lang-blocks {
+  display: flex;
+  gap: 20px;
+}
+
+.lang-block {
+  flex: 1;
+  position: relative;
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.lang-block img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  bottom: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(122, 215, 236, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: bottom 0.3s;
+  font-weight: bold;
+}
+
+.lang-block:hover .overlay {
+  bottom: 0;
+}
+
+
+/* PROJET */
+.card {
+  height: 300px;
+}
+
+.card-img-top {
+  margin: auto;
+  max-height: 150px;
+  width: auto;
+
+}
+
+.card-text {
+  background: linear-gradient(90deg, #030303, #f8f8f8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/*Style de bouton*/
+.project {
+  display: inline-block;
+  background-color: #007bff;
+  color: rgb(252, 247, 247);
+  text-decoration: none;
+  padding: 8px 15px;
+  font-size: 15px;
+  border-radius: 60px;
+  transition: background-color 0.2s;
+  border: none;
+}
+
+.project:hover {
+  background-color: #FF1493;
+}
+
+/* DIVERS */
+/* Boutons Divers */
+/* Contenu divers caché par défaut */
+.content-divers {
+  display: none;
+}
+
+/* Contenu actif */
+.content-divers.active {
+  display: block;
+}
+
+/* Boutons Divers */
+.buttons-divers {
+  margin-bottom: 20px;
+}
+
+.buttons-divers button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  cursor: pointer;
+  border: none;
+  background-color: #2848a7;
+  /* Vert */
+  color: white;
+  border-radius: 5px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.buttons-divers button:hover {
+  background-color: #70c6e2;
+  transform: scale(1.05);
+}
+
+/* Blocs Livre */
+/* Paragraphe introductif Livre */
+.livre-intro {
+  margin-bottom: 20px;
+  font-size: large;
+  font-weight: 500;
+  color: #333;
+  text-align: justify;
+}
+
+
+.divers-blocks {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.divers-block {
+  cursor: pointer;
+  flex: 1;
+  max-width: 400px;
+  /* largeur max pour garder un look homogène */
+  aspect-ratio: 2/3;
+  /* format vertical type livre (ex : 200x300) */
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #f0f0f0;
+  /* fond clair */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.divers-block img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* l'image prend tt le bloc*/
+}
+
+.divers-block:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* Texte divers */
+.divers-text {
+  margin-top: 10px;
+  font-style: italic;
+  text-align: justify;
+  color: #555;
+}
+/*HAND BALL*/
+.run {
+  display: block;
+  /* nécessaire pour margin auto */
+  margin: 0 auto;
+  /* centre horizontalement */
+  max-width: 100%;
+  /* adapte à la largeur du bloc */
+  height: auto;
+  /* conserve les proportions */
+}
+
+/* CUISINE*/
+.recettes-container {
+  display: flex;
+  gap: 20px;              
+  justify-content: center;          
+  margin-top: 15px;
+}
+
+.recette {
+  text-align: center;      
+  flex: 1 1;  
+  max-width: 300px;       
+}
+
+.recette img {
+  width: 250px;      
+  height: 450px;              
+  border-radius: 8px;      
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.recette h4 {
+  margin-top: 8px;
+  font-weight: 500;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Contact*/
+.contact {
+    margin-left: 6%;
+}
+.mail {
+    height: 30px;
+    float: left;
+}
+
+/* Revenir vers le haut */
+#backToTop {
+  position: fixed;
+  /* reste toujours visible à l’écran */
+  bottom: 20px;
+  /* distance du bas */
+  right: 20px;
+  /* distance de la droite */
+  display: none;
+  /* caché par défaut */
+  background-color: #333;
+  /* style bouton */
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 24px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+  z-index: 100;
+  /* au-dessus du contenu */
+}
+
+#backToTop.show {
+  display: block;
+  /* apparaît quand la classe "show" est ajoutée */
+  opacity: 0.8;
+}
+
+#backToTop:hover {
+  opacity: 1;
+  /* effet hover */
+}
+
+/* 🔹 RESPONSIVE MOBILE */
+@media screen and (max-width: 768px) {
+  .project-bottom-row {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+
+  .theme-toggle {
+    position: static;
+    margin-top: 10px;
+  }
+
+  .presentation-container {
+    flex-direction: column;
+    /* Passe en colonne */
+    align-items: center;
+    text-align: center;
+  }
+
+  .photo-circle {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+}

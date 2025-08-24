@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - COPEAU Clara</title>
+  <link rel="icon" type="image/png" href="./image/favicon.png">
+
+  <!---------------------------------------- Police d'écriture Google Fonts ---------------------------------------------->
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="js/bootstrap.js"></script>
+  <script src="js/mainjs.js" defer></script>
+</head>
+
+<body>
+
+  <!---------------------------------------- Navigation principale ------------------------------------------------------->
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" id="navbar">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img src="./image/cc.png" class="logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#apropos">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#formation">Formation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Expérience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#competences">Compétences</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projets">Projets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#divers">Divers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#cv">CV</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item"> <button class="theme-toggle nav-link" onclick="toggleTheme()">🌞 / 🌙</button></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!------------------------------------------------ PRÉSENTATION RAPIDE ------------------------------------------------->
+  <section id="presentation" style="margin-top: 60px;">
+    <div class="presentation-container">
+      <div class="text">
+        <h1>COPEAU Clara</h1>
+        <p><b>Étudiante de deuxième année de BUT Réseaux et Télécommunications.</b><br>
+          Alternante chez Clermont Auvergne Métropole</p>
+      </div>
+
+      <!------------------------------------------- Photo de profil ronde ------------------------------------------------>
+      <div class="photo-circle">
+        <img src="./image/profil.jpg" alt="Photo de Clara" />
+      </div>
+    </div>
+  </section>
+
+  <!---------------------------------------------- À PROPOS DE MOI ------------------------------------------------------->
+  <section id="apropos">
+    <h2>À propos de moi</h2>
+    <p>
+      Je suis Clara, étudiante de deuxième année en Bachelor Universitaire et Technologique en
+      <b>Réseaux et Télécommunications</b> à Aubière (63). <br>
+      J'ai 20 ans et je viens de l'Ile de la Réunion (974). <br><br>
+    </p>
+    <p>
+      J'ai choisi cette formation pour son <b>côté pratique</b>, mais aussi parce qu'elle offre une
+      spécialisation en <b>cybersécurité</b>, domaine dans lequel je souhaite orienter mon parcours
+      professionnel. Cette formation propose également d'autres aspects tels que la <b>programmation,
+        les réseaux et les télécommunications</b>. <br>
+      <br>
+    </p>
+    <p>
+      Je suis quelqu'un qui <b>aime apprendre</b> et <b>améliorer</b> les compétences acquises.
+      Si je crée un programme qui fonctionne mais qu'il existe une <b>alternative plus performante</b>,
+      je vais essayer de la trouver. Je suis <b>curieuse, autonome et capable de travailler en équipe</b>,
+      ces compétences étant, pour moi, <b>primordiales</b> pour réussir aussi bien sur le <b>plan professionnel
+        que personnel</b>.
+      <br>
+      Fort de ces compétences, je fais mon alternance dans l'entreprise <b>Clermont Auvergne
+        Métropole</b> depuis septembre 2024. Cela me permet de gagner en expériences aussi bien dans les réseaux
+      que dans la communication à travers le contact client. J'ai pu mener un projet que je vous présenterez par la
+      suite
+    </p>
+    <BR>
+    <p>
+      A compté de septembre 2026, je souhaite intégrer <b>l’ENSEEIHT</b> au sein du département <b>Sciences du
+        Numérique</b>
+      pour obtenir le diplôme d’ingénieur et me spécialiser en cybersécurité.
+
+    </p>
+  </section>
+
+  <!-- 🔹 FORMATION académique -->
+  <section id="formation">
+    <h2>Formation</h2>
+
+    <!-- 🔸 Carte : IUT Clermont Auvergne -->
+    <div class="formation-card" data-target="slide-iut">
+      <span>IUT Clermont Auvergne</span>
+      <span class="arrow">→</span>
+    </div>
+
+    <!-- 🔸 Carte : Lycée -->
+    <div class="formation-card" data-target="slide-lycee">
+      <span>Lycée Ambroise Brugière</span>
+      <span class="arrow">→</span>
+    </div>
+  </section>
+
+  <!-- 🔸 SLIDE IUT -->
+  <div id="slide-iut" class="slide-page">
+    <button class="close-btn" onclick="closeSlide('slide-iut')">✕</button>
+    <h2>IUT Clermont Auvergne</h2>
+    <p><strong>Année :</strong> 2023 - Présent</p>
+    <p><strong>Formation :</strong> BUT Réseaux et Télécommunications - Alternance</p>
+    <p><strong>Statut :</strong> 2ème année en alternance à Clermont Auvergne Métropole</p>
+    <p><strong>Option :</strong> Cybersécurité</p>
+    <br><br>
+    <h2>Objectif</h2>
+    <p>Le BUT Réseaux et Télécommunications a pour objectif
+      de former, en trois ans, des techniciens supérieurs polyvalents capables de concevoir, installer,
+      configurer, maintenir et sécuriser les réseaux informatiques et de télécommunications.
+      Alliant théorie et pratique, il prépare à une insertion professionnelle rapide ou à la poursuite
+      d’études en école d’ingénieurs ou master spécialisés en réseaux et cybersécurité.</p>
+    </p>
+  </div>
+
+  <!-- 🔸 SLIDE Lycée -->
+  <div id="slide-lycee" class="slide-page">
+    <button class="close-btn" onclick="closeSlide('slide-lycee')">✕</button>
+    <h2>Lycée Ambroise Brugière</h2>
+    <p><strong>Année :</strong> 2020 - 2023</p>
+    <p><strong>Formation :</strong> Baccalauréat Général</p>
+    <p><strong>Spécialités :</strong> Numérique et Sciences Informatiques, Mathématiques</p>
+    <p>J'ai suivi une <b>terminale générale</b> au lycée Ambroise Brugière, où j'ai obtenu mon Baccalauréat.
+      J'ai choisi ces spécialités car j'étais fortement intéressée
+      par l'informatique, notamment pour la <b>partie Web et la programmation</b>.
+      Les mathématiques, quant à elles, étaient plutôt motivées par la partie <b>probabilité</b>.
+    </p>
+  </div>
+
+  <!-- 🔹 EXPÉRIENCE professionnelle -->
+  <section id="experience">
+    <h2>Expérience professionnelle</h2>
+    <!-- Alternance -->
+    <h5><b>Alternance chez <i>Clermont Auvergne Métropole</i>, Clermont-Ferrand (Septembre 2024 - Aujourd’hui)</b></h5>
+    <img class="CAM" src="image/exp-pro/CAM.png" alt="logo cam">
+    <p class="exp">
+      Durant ma première année de BUT Réseaux et Télécommunications, j’ai eu le choix entre poursuivre
+      en formation initiale ou en alternance. J’ai opté pour <b>l’alternance</b> afin de mettre en pratique
+      les connaissances acquises au cours de ma formation et de développer de réelles compétences professionnelles.
+      En alternance au sein de Clermont Auvergne Métropole en tant que <b>technicienne réseaux et systèmes</b>, j’ai
+      participé
+      à un projet de <b>migration des switchs Avaya obsolètes</b> vers des équipements Aruba et HP plus récents et
+      sécurisés.
+      <br><br>
+      Mes missions principales :
+    <ul>
+      <li>Préparation et configuration des switchs,</li>
+      <li>Installation et mise en service sur site,</li>
+      <li>Gestion des interventions avec les utilisateurs,</li>
+      <li>supervision à distance et maintien de la continuité réseau.</li>
+    </ul>
+    </p>
+    <br>
+    <!-- Aide aux devoirs -->
+    <h5><b>Aide aux devoirs chez <i>Solidarité populaire</i>, Clermont-Ferrand (Juin 2020 - Juin 2024)</b></h5>
+    <img class="AAD" src="image/exp-pro/aaad.jpg" alt="logo secours-pop">
+    <p class="exp">
+      J'ai eu l'opportunité d'effectuer du <b>bénévolat</b> en soutien scolaire, auprès d’élèves du primaire jusqu’au
+      lycée.
+      Mon rôle consistait à les aider dans la <b>compréhension</b> de leurs devoirs et à apporter un
+      <b>accompagnement</b> dans toutes
+      les matières, avec un accent particulier sur les matières scientifiques pour les collégiens et lycéens. Les
+      séances,
+      organisées principalement le <b>week-end</b> ainsi que le <b>mardi</b> et le <b>jeudi soir</b>, m’ont permis de
+      développer mon sens des <b>responsabilités</b> et ma <b>pédagogie</b>.
+    </p>
+    <br><br>
+    <!-- Cordée réussite -->
+    <img class="Jury" src="image/exp-pro/jury.jpg" alt="logo jury">
+    <h5><b>Cordée de la réussite au <i>Lycée Gergovie</i>, Clermont-Ferrand (Février 2024)</b></h5>
+
+    <p class="exp">
+      J'ai eu l'opportunité de faire partie du <b>jury</b> lors des soutenances des
+      <b>Cordées de la Réussite</b>, un programme visant à favoriser l'<b>égalité des chances</b>.
+      Durant cette journée, j'ai assisté aux <b>présentations des élèves</b> de ce lycée concernant
+      leur stage. Nous étions par petits groupes de trois, et nous devions donner des <b>conseils et
+        des pistes</b> d'amélioration aux élèves pour les aider à <b>réussir</b> leurs présentations
+      de fin d'année.
+    </p>
+    <br>
+    <!-- YOU -->
+    <h5><b>Serveuse chez <i>YOU</i>, Clermont-Ferrand (Août 2023 - Novembre 2023)</b></h5>
+    <img class="you" src="image/exp-pro/you.jpg" alt="logo you">
+    <p class="exp">
+      Dans le cadre d'un <b>travail étudiant</b>, j'ai occupé le poste de serveuse au restaurant You à Clermont-Ferrand.
+      <br><br>
+      Mes missions principales :
+    <ul>
+      <li>Prise de commandes et service à table,</li>
+      <li>Gestion des stocks,</li>
+      <li>Gestion des interventions avec les utilisateurs,</li>
+      <li>supervision à distance et maintien de la continuité réseau.</li>
+    </ul>
+    Suite aux services à forte affluence, j'ai développé certaines compétences telles que la <b>gestion du stress, la
+      polyvalence et l'autonomie</b>.
+    <br><br>
+    </p>
+  </section>
+
+  <!-- 🔹 COMPÉTENCES -->
+  <section id="competences">
+    <h2>Compétences</h2>
+    <div class="buttons">
+      <button id="btn-tech">Technique</button>
+      <button id="btn-human">Humaine</button>
+      <button id="btn-lang">Langue</button>
+    </div>
+
+    <!-- Contenu Technique -->
+    <div id="tech" class="content">
+      <div class="tech-blocks">
+        <!--Réseau-->
+        <div class="tech-block"
+          data-text="Au cours de ma formation et de mon alternance, j’ai développé de solides compétences en <b>réseaux</b>.
+J’ai travaillé sur l’<b>installation et la configuration</b> d’équipements (Cisco, Aruba, HP, D-Link), en mettant en place des <b>VLAN</b>, du <b>routage dynamique</b> (RIP, OSPF, EIGRP, BGP, MPLS), ainsi que des <b>portails captifs Wi-Fi</b>.
+J’ai également configuré et sécurisé des <b>services essentiels</b> comme <b>DNS</b>, <b>DHCP</b>, <b>SSH</b>, <b>FTP/SFTP</b>, <b>LDAP</b> et <b>SNMP</b>.
+Mon parcours m’a aussi permis d’explorer les <b>réseaux cellulaires</b> (2G à 5G) à l’aide de simulateurs comme <b>SRSRAN</b>, en comprenant des notions clés telles que le <b>handover</b>, le <b>paging</b> et le <b>découpage cellulaire</b>.
+Enfin, j’ai étudié l’<b>infrastructure des réseaux opérateurs et d’Internet</b>, notamment les couches d’<b>accès</b>, de <b>collecte</b> et de <b>cœur de réseau</b>, le fonctionnement de la <b>fibre optique</b> (FTTH, FTTO, etc.), et les équipements associés (<b>OLT</b>, <b>ONT</b>, multiplexeurs optiques, <b>BRAS</b>, <b>BNG</b>).">
+          <img src="image/competence/te/res.jpg" alt="Réseau">
+          <div>Réseaux</div>
+        </div>
+        <!--Systeme-->
+        <div class="tech-block"
+          data-text="Au cours de ma formation, j’ai acquis de l’expérience en <b>virtualisation</b>, en utilisant des hyperviseurs de type 2 (<b>VirtualBox</b>, <b>VMware Workstation</b>) puis de type 1 (<b>vSphere</b>, <b>Hyper-V</b>, <b>QEMU</b>), tout en mettant l’accent sur la gestion des <b>snapshots</b> et <b>sauvegardes</b>.
+J’ai également appris à administrer un <b>environnement Active Directory</b>, en gérant les <b>utilisateurs</b>, <b>groupes</b> et <b>partages</b> avec des droits d’accès précis.">
+          <img src="image/competence/te/sys.png" alt="System">
+          <div>Sytèmes</div>
+        </div>
+        <!-- Prog-->
+        <div class="tech-block"
+          data-text="
+  Au cours de ma formation, j’ai acquis des compétences variées en <b>programmation</b> à travers différents langages et environnements. 
+  J’ai notamment appris à développer en <b>Python</b>, en manipulant les notions fondamentales 
+  (variables, boucles, conditions, fonctions, listes) et en mettant en œuvre des algorithmes de cryptographie tels que 
+  <b>RSA</b> et <b>Diffie-Hellman</b>. 
+  J’ai également travaillé sur le <b>développement Web</b> en utilisant <b>HTML</b>, <b>CSS</b> et <b>JavaScript</b>, afin de créer des interfaces dynamiques et interactives. 
+  Par ailleurs, j’ai découvert l’utilisation de <b>Linux</b> et des commandes en ligne de commande, ce qui m’a permis d’écrire des <b>scripts Bash</b> intégrant des boucles et conditions pour automatiser des tâches système. 
+  J’ai aussi approfondi mes connaissances en <b>bases de données</b> (<b>MySQL</b>, <b>NoSQL</b>, <b>MongoDB</b>), en apprenant à créer des schémas, insérer et manipuler des données à l’aide de requêtes, mais aussi à interagir avec elles via <b>PHP</b> ou <b>Node.js</b>. 
+  En complément, j’ai étudié le langage <b>Java</b> et les concepts de la <b>programmation orientée objet</b>, appliqués notamment dans un projet <b>Android Studio</b> consistant à développer une application mobile inspirée de <b>X</b> (anciennement Twitter). 
+  Enfin, j’ai utilisé <b>PowerShell</b> pour administrer des serveurs <b>Windows</b> et automatiser certaines tâches, renforçant ainsi mes compétences en scripting et administration système.">
+          <img src="image/competence/te/prog.jpg" alt="Prog">
+          <div>Programmation</div>
+        </div>
+        <!--Téléphonie-->
+        <div class="tech-block"
+          data-text="Au cours de ma formation, notamment lors des travaux dirigés et des travaux pratiques, j’ai découvert le fonctionnement de la <b>téléphonie analogique</b>, puis de la <b>téléphonie numérique</b>, et enfin de la <b>VoIP</b>. 
+  J’ai appris à configurer un <b>IPBX</b> afin d’assurer la <b>communication interne</b> entre plusieurs postes téléphoniques, ainsi qu’à établir des liaisons avec des <b>téléphones fixes et mobiles</b> externes. 
+  J’ai également acquis des compétences dans la configuration de <b>téléphones IP</b>, de <b>serveurs d’appel</b> et de <b>softphones</b>, ainsi que dans la mise en place de <b>Trunks SIP</b> et de services de <b>messagerie vocale</b>. 
+  Ces connaissances me permettent aujourd’hui de déployer un <b>service téléphonique complet</b>, incluant la création de <b>groupes d’appels</b> et la <b>redirection des messages</b>.">
+          <img src="image/competence/te/tel.jpg" alt="Compétence 3">
+          <div>Téléphonie</div>
+        </div>
+        <!-- Télécom-->
+        <div class="tech-block"
+          data-text=" Au cours de ma formation et de mon alternance, j’ai acquis de solides compétences en <b>télécommunications</b> en manipulant divers équipements et technologies. 
+  J’ai appris à utiliser des <b>générateurs de basses fréquences (GBF)</b> <b>RIGOL</b> pour produire différents signaux, ainsi que des <b>oscilloscopes</b> <b>Keysight</b> pour les analyser en <b>domaine temporel</b> et <b>fréquentiel</b>. 
+  J’ai également travaillé avec des <b>analyseurs de spectre</b> (<b>RIGOL</b>, <b>SIGLENT</b>, <b>ANRITSU</b>) pour observer et étudier les signaux dans le domaine fréquentiel. 
+  En parallèle, j’ai développé des compétences en <b>fibre optique</b> (câbles <b>monomodes</b> et <b>multimodes</b>), les <b>connecteurs</b>, les <b>techniques de soudure</b> et l’utilisation d’<b>OTDR</b> <b>ANRITSU</b> pour mesurer les <b>pertes optiques</b> et la <b>puissance transmise</b>. 
+  En entreprise, j’ai participé à l’<b>installation de fibres</b> reliant différents sites et réalisé des <b>tests de performance</b>. 
+  J’ai étudié les <b>communications sans fil</b> via l’utilisation d’<b>antennes</b> et l’analyse des <b>pertes de signal</b>, ainsi que le fonctionnement de la <b>TNT</b> (Télévision Numérique Terrestre) avec des équipements <b>TRIAX</b>, <b>ALCAD</b>, satellites <b>Astra</b> et <b>Hot Bird</b>, et des <b>analyseurs de champ</b> <b>SEFRAM</b>.">
+          <img src="image/competence/te/telecom.jpg" alt="Compétence 4">
+          <div>Télécommunications</div>
+        </div>
+        <!--Cyber -->
+        <div class="tech-block"
+          data-text="Au cours de ma formation et de mon alternance, j’ai développé de solides compétences en <b>sécurité informatique</b>.<br>
+J’ai été initié au <b>pentesting</b> et à l’exploitation de vulnérabilités via <b>Kali Linux</b>, <b>Metasploit</b>, <b>Burp Suite</b> et d’autres outils, en suivant les étapes de <b>collecte passive</b>, <b>collecte active</b> et <b>CVSS/CVE</b>.<br>
+J’ai configuré et utilisé des <b>reverse proxy HAProxy</b> avec <b>load balancing</b>, <b>redirection HTTPS</b> et <b>HSTS</b>, ainsi que des systèmes d’authentification <b>Wi-Fi</b> via <b>FreeRADIUS</b> et des <b>portails captifs</b>, et sécurisé le <b>DNS</b> avec <b>DNSSEC</b>.<br>
+J’ai travaillé sur des <b>pare-feux</b> <b>Stormshield</b> et <b>Palo Alto</b> (en alternance) pour gérer les règles de filtrage, <b>NAT/PAT</b> et <b>VPN SSL</b>, et appliqué des techniques de <b>sécurisation LAN</b> contre des attaques comme <b>SYN Flood</b> ou <b>ARP spoofing</b> avec <b>SYN cookies</b> et <b>port knocking</b>.<br>
+Enfin, j’ai sécurisé des <b>annuaires LDAP</b> avec <b>TLS</b>, <b>SASL</b>, <b>Kerberos</b> et <b>ACL</b> pour garantir l’authentification, le contrôle d’accès et la confidentialité des données.">
+          <img src="image/competence/te/cyber.jpg" alt="Cyber">
+          <div>Sécurité</div>
+        </div>
+      </div>
+      <div id="tech-text" class="tech-text"></div>
+    </div>
+
+    <!-- Contenu Humaine -->
+    <div id="human" class="content">
+      <div class="human-blocks">
+        <div class="human-block">
+          <img src="image/competence/hum/stress.png" alt="Gestion du stress">
+          <div class="Hoverlay"> Gestion du stress </br>Suite à mes expériences en restauration, j’ai appris à gérer mon
+            stress et à garder mon sang-froid lors de situations de forte pression.</p>
+          </div>
+        </div>
+        <div class="human-block">
+          <img src="image/competence/hum/autono.png" alt="Autonomie">
+          <div class="Hoverlay">Autonomie <br> En entreprise, j’ai développé mon autonomie en sachant organiser mon
+            travail, prendre des initiatives et avancer efficacement sans supervision constante.</div>
+        </div>
+        <div class="human-block">
+          <img src="image/competence/hum/patience.avif" alt="Patience">
+          <div class="Hoverlay">Patience <br> Mon expérience de bénévolat m’a permis de développer patience et pédagogie
+            en adaptant mes explications aux besoins des élèves.</div>
+        </div>
+      </div>
+    </div>
+    <!-- Contenu Langue -->
+    <div id="lang" class="content">
+      <div class="lang-blocks">
+        <div class="lang-block">
+          <img src="image/competence/langue/Ang.png" alt="Anglais">
+          <div class="overlay">Niveau B2</div>
+        </div>
+        <div class="lang-block">
+          <img src="image/competence/langue/esp.png" alt="Espagnol">
+          <div class="overlay">Niveau B1+</div>
+        </div>
+        <div class="lang-block">
+          <img src="image/competence/langue/run.png" alt="Kréol">
+          <div class="overlay">Créol Réunionnais <br> Niveau natif</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 PROJETS réalisés -->
+  <section id="projets">
+    <h2>Projets</h2>
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+      <!-- Projet Avaya-->
+      <div class="col">
+        <div class="card">
+          <img src="./image/projet/Avaya.png" class="card-img-top" alt="Avaya">
+          <div class="card-body">
+            <h5 class="card-title">Migration des Avaya</h5>
+            <p class="card-text">Au cours de mon alternance de 2ème année j'ai pu mener un</p>
+            <div>
+              <a href="#" class="project" onclick="Avaya()">Voir le projet →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Projet fin année -->
+      <div class="col">
+        <div class="card">
+          <img src="./image/projet/siteWeb.png" class="card-img-top" alt="Web">
+          <div class="card-body">
+            <h5 class="card-title">Projet Intégratif</h5>
+            <p class="card-text">Mettre en pratique les compétences de la 1ère année</p>
+            <div>
+              <a href="#" class="project" onclick="Web()">Voir le projet →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Projet  -->
+      <div class="col">
+        <div class="card">
+          <img src="./image/projet/pentest.jpg" class="card-img-top" alt="pentest">
+          <div class="card-body">
+            <h5 class="card-title">Pentesting</h5>
+            <p class="card-text">Dans le cadre de mon parcours en cybersécurité, il est essen</p>
+            <div>
+              <a href="#" class="project" onclick="Pentest()">Voir le projet →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="./image/projet/android.webp" class="card-img-top" alt="android">
+          <div class="card-body">
+            <h5 class="card-title">Nexus</h5>
+            <p class="card-text">Dans le cadre de mon cursus à l’IUT, j’ai conçu et développé</p>
+            <div>
+              <a href="#" class="project" onclick="Nexus()">Voir le projet →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 DIVERS : langues, loisirs -->
+  <section id="divers">
+    <h2>Divers</h2>
+    <div class="buttons-divers">
+      <button id="btn-livre">Livre</button>
+      <button id="btn-hb">Handball</button>
+      <button id="btn-cuisine">Cuisine</button>
+    </div>
+
+    <!-- Contenu Livre -->
+    <div id="livre" class="content-divers">
+      <!-- Paragraphe introductif -->
+      <p class="livre-intro">
+        Découvrez ma sélection de livres préférés, couvrant divers thèmes et genres, que j’ai appréciés et que je
+        recommande.
+      </p>
+      <div class="divers-blocks">
+        <div class="divers-block"
+          data-text="Ça commence de manière très simple : un couple cherche une nounou pour leurs enfants et engage Louise, 
+          une femme parfaite en apparence. Elle devient vite indispensable, presque trop… et petit à petit, cette relation 
+          de confiance se transforme en piège, jusqu’au drame. Ce que j’ai aimé, c’est la façon dont l’autrice installe une 
+          tension dès les premières pages, tout en parlant de thèmes profonds comme la famille, la dépendance, la domination 
+          sociale. C’est à la fois captivant, inquiétant et impossible à lâcher. <br> En résumé, Chanson douce est une 
+          réflexion sur la violence de la pression pesant sur ces mères qui souhaitent s'épanouir ailleurs qu'au foyer.">
+          <img src="image/Divers/livre/chanson-douce.jpg" alt="Chanson douce">
+        </div>
+        <div class="divers-block" data-text="Stella et Will sont deux adolescents atteints de mucoviscidose, une maladie grave qui les oblige à 
+          passer beaucoup de temps à l’hôpital. Pour éviter tout risque d’infection, ils doivent rester à deux mètres 
+          l’un de l’autre, sans jamais pouvoir se toucher. Stella est organisée, disciplinée, prête à tout pour 
+          prolonger sa vie. Will, au contraire, est rebelle, fatigué des traitements et désabusé. Contre toute attente, 
+          ils tombent amoureux. Mais leur amour est impossible : s’aimer, pour eux, c’est accepter la distance. Le livre 
+          explore ce dilemme bouleversant entre le besoin vital de rester éloignés et le désir irrépressible de se rapprocher. 
+          Il esxiste également adaptation cinématographique.
+          <br> 
+          C'est l'un de mes livre préféré car il y a une leçon importante à retenir : 
+          <br>
+          parfois, l’amour se mesure moins aux gestes qu’à la force du lien invisible qui unit deux personnes.">
+          <img src="image/Divers/livre/ffa.jpg" alt="Five Feet Appart">
+        </div>
+        <div class="divers-block" data-text="Wicked Game nous plonge dans une romance passionnelle et dangereuse où l’amour 
+        devient un jeu risqué. On y suit deux personnages que tout oppose, mais dont l’attirance irrésistible les entraîne 
+        dans une relation faite de tension, de séduction et de choix impossibles. Entre désir, secrets et lutte intérieure, 
+        ce roman explore les limites de ce qu’on est prêt à sacrifier par amour.
+        <br>
+        Ce qu'il faut retenir est que parfois, les sentiments les plus intenses peuvent aussi être les plus destructeurs ; 
+        savoir aimer, c’est aussi apprendre à poser ses propres limites.">
+          <img src="image/Divers/livre/wicked-game.jpg" alt="Wicked game">
+        </div>
+        <div class="divers-block"
+          data-text="Fallen Angel raconte l’histoire d’un homme brisé, marqué par son passé, qui ne 
+        croit plus en rien… jusqu’à ce qu’une rencontre vienne bouleverser toutes ses certitudes. Entre ténèbres intérieures, 
+        passion interdite et quête de rédemption, c’est une romance intense qui explore à la fois la fragilité et la force de l’amour.
+        <br>
+        La leçon à retenir : même les cœurs les plus abîmés peuvent retrouver la lumière quand ils acceptent de s’ouvrir à l’autre.">
+          <img src="image/Divers/livre/fallen-angel.jpg" alt="fallen Angel">
+        </div>
+      </div>
+      <div id="livre-text" class="divers-text"></div>
+    </div>
+    <!-- Contenu Handball -->
+    <div id="hb" class="content-divers">
+      <p>En 2019, avec mon équipe de La Réunion, nous avons réussi à être premières de l'île en minimes filles et avons
+        été sélectionnées
+        pour le championnat de France. Ce fut une expérience extraordinaire qui m'a permis de m'améliorer et de
+        rencontrer de nouvelles
+        personnes qui partagent la même passion.</p>
+      <img src="./image/Divers/equipe.jpg" alt="Handball" class="run">
+    </div>
+    <!-- Contenu Cuisine -->
+    <div id="cuisine" class="content-divers">
+      <p>La cuisine occupe une place importante dans ma vie et j’aime autant élaborer des recettes salées que sucrées.
+        Le goût du sucré m’a été transmis par mes parents, avec qui je préparais de nombreux gâteaux et goûters, comme
+        des crêpes ou des beignets. Quant aux plats salés, c’est grâce à mes grands-parents que j’ai découvert la
+        richesse des saveurs : ils tenaient un restaurant à La Réunion, spécialisé dans les spécialités de l’île. Avec
+        le temps, j’ai également pris plaisir à expérimenter seul, en créant et en maîtrisant de nouvelles recettes pour
+        enrichir mon répertoire culinaire.
+        <br>
+      <p>Voici quelques images de mes recettes :</p>
+      <div class="recettes-container">
+        <div class="recette">
+          <img src="./image/Divers/cuisine/gateau.jpg" alt="Gâteau">
+          <h4>Gâteau</h4>
+        </div>
+
+        <div class="recette">
+          <img src="./image/Divers/cuisine/mini-pate.jpg" alt="Mini-paté">
+          <h4>Mini paté Créol après cuisson</h4>
+        </div>
+
+        <div class="recette">
+          <img src="./image/Divers/cuisine/pate.jpg" alt="Paté Créol">
+          <h4>Paté Créol avant cuisson</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 CV à télécharger -->
+  <section id="cv">
+    <h2>CV</h2>
+    <p>Téléchargez mon CV : <a href="./fichier/CV.pdf" target="_blank">Cliquez ici</a></p>
+  </section>
+
+  <!-- 🔹 CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <section class="contact">
+      <img class="mail" src="./image/Contact/mail.png" alt="" />
+      <p class="add">&nbsp; Mail : clara.copeau@etu.uca.fr</p>
+      <img class="mail" src="./image/Contact/tel.png" alt="" />
+      <p class="tele">&nbsp; Tél. : 07 83 ** ** **</p>
+      <div class="linkedin">
+        <img class="mail" src="./image/Contact/linkedin.png" alt="" />
+        <a class="link" target="blank" href="https://www.linkedin.com/in/clara-copeau-05024a2aa/">&nbsp; COPEAU Clara</a>
+    </section>
+  </section>
+
+  <!-- 🔹 PIED DE PAGE -->
+  <footer>
+    &copy; 2025 Clara Copeau. Tous droits réservés.
+  </footer>
+
+  <!-- 🔸 Bouton retour en haut -->
+  <button id="backToTop" title="Retour en haut">↑</button>
+</body>
+
+</html>

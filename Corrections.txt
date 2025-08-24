@@ -1,0 +1,6 @@
+Corrections :
+- Global  : Ajout d'un bouton pour remonter en haut après le scroll (plus fluide par rapport à ton menu)
+- Formation : Fermeture auto des slides "formation" quand on en ouvre une ou qu'on clique dans le body
+- Compétences : ajout du curseur au survol
+- Projet : Regler affichage des images pour une cohérence visuelle
+Ajout curseur pointer sur les 

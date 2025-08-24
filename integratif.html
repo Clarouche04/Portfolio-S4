@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projet - Intégratif</title>
+    <link rel="icon" type="image/png" href="./image/favicon.png">
+
+    <!---------------------------------------- Police d'écriture Google Fonts ---------------------------------------------->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/projet/style.css" />
+    <script src="./js/bootstrap.js"></script>
+    <script src="./js/mainjs.js" defer></script>
+</head>
+
+<body>
+    <div class="project-block">
+        <!-- Header -->
+        <header>
+            <a href="#" class="project" onclick="Accueil()">Retour au portfolio</a>
+            <h1>Projet Intégratif</h1>
+            <ul class="nav-item"> <button class="theme-toggle nav-link" onclick="toggleTheme()">🌞 / 🌙</button></ul>
+            <div class="project-img">
+                <img src="./image/projet/siteWeb.png" alt="IUT_pentest">
+            </div>
+        </header>
+        <p>Dans le cadre de mon parcours en cybersécurité, il est essentiel de savoir sécuriser un réseau, une machine
+            ou un service. Il est également essentiel de saisir comment un assaillant pourrait déjouer ces protections
+            pour mieux anticiper et se défendre contre les dangers. Dans cette perspective, j'ai appris à effectuer des
+            tests d'intrusion (pentesting), une compétence essentielle qui permet de mesurer de manière tangible la
+            solidité des systèmes de sécurité.
+            <br><br>
+        </p>
+        <!-- Objectif -->
+        <section class="objectif">
+
+            <h2>Objectif</h2>
+
+
+            <p>L’objectif de ce projet n’était pas d’apprendre à enfreindre la loi, mais de <b>comprendre le
+                    fonctionnement d’un attaquant</b> afin d’identifier les failles de sécurité d’un système et de mieux
+                s’en protéger. Le <b>pentesting</b> est une étape essentielle en cybersécurité, permettant de
+                <b>détecter, analyser et corriger</b> les vulnérabilités d’un réseau, d’une machine ou d’un service.
+                J’ai ainsi mis en pratique différents outils étudiés en cours tels que <b>Metasploit</b>, <b>Nmap</b>,
+                <b>BurpSuite</b>, <b>Hydra</b> et <b>Dirbuster</b>, dans un environnement sécurisé et contrôlé.</p>
+            <h3><b>Mission</b></h3>
+            <p>J’avais à ma disposition <b>cinq machines virtuelles vulnérables</b> ainsi qu’une machine <b>Kali
+                    Linux</b> pour mener mes attaques.
+            </p>
+        </section>
+
+        <!-- Mission -->
+        <section class="mission-integratif">
+            <h2>Mission - Grandes étapes</h2>
+            <img src="./image/projet/web-pag/infra.png" alt="wbs">
+            <p>Ma mission a consisté à concevoir et déployer une infrastructure adaptée comprenant :
+            <ul>
+                <li> L’installation de 12 PCs, 3 serveurs (Linux, Windows, Téléphonie), un switch, un routeur, un
+                    pare-feu et
+                    des points d’accès Wi-Fi, </li>
+
+                <li>La configuration des VLANs pour segmenter les services et du routage inter-VLAN,</li>
+
+                <li>La mise en place d’Active Directory, du serveur DHCP/DNS, d’un serveur FTP, d’un site web (PHP +
+                    base de données) et de la téléphonie VoIP,</li>
+
+                <li> La sécurisation avec VPN, pare-feu Stormshield, supervision via Grafana/Wazuh/Uptime Kuma,</li>
+                <li> La préparation de tests d’intrusion et la documentation complète de l’infrastructure.</li>
+            </ul>
+            <br>
+
+            Ce projet m’a permis de développer à la fois mes compétences techniques en réseaux et cybersécurité, et mes
+            compétences organisationnelles en gestion de projet et en travail en équipe. </p>
+        </section>
+
+        <!-- Résultats -->
+        <section class="resultats-integratif">
+            <h2>Résultats</h2>
+            <p>Ce projet m’a permis de concevoir et déployer une <b>infrastructure complète</b> répondant aux besoins de
+                l’entreprise, incluant un réseau structuré avec <b>VLANs</b>, des <b>serveurs</b> (Web, <b>DHCP</b>,
+                <b>AD</b>, <b>VoIP</b>), un <b>Wi-Fi sécurisé</b>, ainsi que des solutions de <b>sauvegarde</b> et de
+                <b>pare-feu</b>. L’implémentation d’outils de <b>surveillance</b>, d’<b>audits de vulnérabilités</b> et
+                de <b>pentests</b> a renforcé la <b>robustesse</b> du système. Ce travail a consolidé mes compétences en
+                <b>administration système</b>, <b>configuration réseau</b> et <b>cybersécurité</b>, tout en développant
+                ma capacité à <b>travailler en équipe</b> sur un projet mené de <b>bout en bout</b>.
+                <br>
+                <br>
+                <a href="./fichier/rapport_integratif.pdf" class="rapport" target="_blank">Voir le rapport</a>
+        </section>
+    </div>
+    <!-- 🔹 PIED DE PAGE -->
+    <footer>
+        &copy; 2025 Clara Copeau. Tous droits réservés.
+    </footer>
+</body>
+
+</html>
